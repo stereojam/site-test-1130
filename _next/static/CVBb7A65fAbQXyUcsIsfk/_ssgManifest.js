@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fproto\u002F[variant]\u002F[nav]","\u002Fproto\u002F[variant]\u002F[nav]\u002Farticle\u002F[slug]","\u002Fproto\u002F[variant]\u002F[nav]\u002Fjourney\u002F[slug]","\u002Fproto\u002F[variant]\u002F[nav]\u002Fstub\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
